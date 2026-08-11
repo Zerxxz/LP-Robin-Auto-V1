@@ -1,0 +1,21 @@
+2026-08-09 01:07:51,995 | WARNING  | ⚠️ No LLM providers configured.
+2026-08-11 05:42:39,395 | INFO     | ✅ Connected | ChainID=2025 | Wallet=0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2026-08-11 05:42:39,488 | INFO     | 📂 Loaded 0 open positions
+2026-08-11 05:42:39,499 | WARNING  | ⚠️ No LLM providers configured.
+2026-08-11 05:42:39,500 | WARNING  | ⚠️ No LLM providers configured.
+2026-08-11 05:42:39,501 | WARNING  | ⚠️ No LLM providers configured.
+2026-08-12 04:30:24,593 | INFO     | ✅ Connected | ChainID=2025 | Wallet=0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2026-08-12 04:30:24,664 | INFO     | 📂 Loaded 0 open positions
+2026-08-12 04:30:24,677 | WARNING  | ⚠️ No LLM providers configured.
+2026-08-12 04:30:24,678 | ERROR    | ❌ Invalid LLM provider format: groq|url|key|model|bad_int
+2026-08-12 04:30:24,679 | WARNING  | ⚠️ No LLM providers configured.
+2026-08-12 05:34:38,115 | INFO     | ✅ Connected | ChainID=2025 | Wallet=0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2026-08-12 05:34:38,122 | INFO     | 📂 Loaded 0 open positions
+2026-08-12 05:34:38,131 | WARNING  | ⚠️ No LLM providers configured.
+2026-08-12 05:34:38,132 | ERROR    | ❌ Invalid LLM provider format: groq|url|key|model|bad_int
+2026-08-12 05:34:38,133 | WARNING  | ⚠️ No LLM providers configured.
+2026-08-12 05:46:43,561 | INFO     | ✅ Connected | ChainID=2025 | Wallet=0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2026-08-12 05:46:43,568 | INFO     | 📂 Loaded 0 open positions
+2026-08-12 05:46:43,578 | WARNING  | ⚠️ No LLM providers configured.
+2026-08-12 05:46:43,579 | ERROR    | ❌ Invalid LLM provider format: groq|url|key|model|bad_int
+2026-08-12 05:46:43,580 | WARNING  | ⚠️ No LLM providers configured.
